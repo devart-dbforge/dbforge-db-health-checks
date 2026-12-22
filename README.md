@@ -1,4 +1,4 @@
-# dbForge Database Benchmark & Health Checks
+# dbForge Database Health Checks
 
 Each check includes a read-only SQL file, a brief article, a full article and an illustrative screenshot.
 
